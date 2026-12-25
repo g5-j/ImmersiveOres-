@@ -259,6 +259,69 @@ public class ModItems {
                 }
             });
 
+
+    public static final Item MYTHRIL_SWORD = registerItem("mythril_sword", properties -> new Item(properties.sword(ModToolMaterials.MYTHRIL, 3.0f, -2.4f)));
+    public static final Item MYTHRIL_PICKAXE = registerItem("mythril_pickaxe", properties -> new Item(properties.pickaxe(ModToolMaterials.MYTHRIL, 1.0f, -2.8f)));
+    public static final Item MYTHRIL_AXE = registerItem("mythril_axe", properties -> new Item(properties.axe(ModToolMaterials.MYTHRIL, 5.0f, -3.0f)));
+    public static final Item MYTHRIL_SHOVEL = registerItem("mythril_shovel", properties -> new Item(properties.shovel(ModToolMaterials.MYTHRIL, 1.5f, -3.0f)));
+    public static final Item MYTHRIL_HOE = registerItem("mythril_hoe", properties -> new Item(properties.hoe(ModToolMaterials.MYTHRIL, -2.0f, 0.0f)));
+    public static final Item MYTHRIL_HELMET = registerItem("mythril_helmet", properties -> new Item(armorProperties(properties, ModArmorMaterials.MYTHRIL, ArmorType.HELMET)));
+    public static final Item MYTHRIL_CHESTPLATE = registerItem("mythril_chestplate", properties -> new Item(armorProperties(properties, ModArmorMaterials.MYTHRIL, ArmorType.CHESTPLATE)));
+    public static final Item MYTHRIL_LEGGINGS = registerItem("mythril_leggings", properties -> new Item(armorProperties(properties, ModArmorMaterials.MYTHRIL, ArmorType.LEGGINGS)));
+    public static final Item MYTHRIL_BOOTS = registerItem("mythril_boots", properties -> new Item(armorProperties(properties, ModArmorMaterials.MYTHRIL, ArmorType.BOOTS)));
+
+    public static final Item COBALT_SWORD = registerItem("cobalt_sword", properties -> new Item(properties.sword(ModToolMaterials.COBALT, 3.0f, -2.4f)));
+    public static final Item COBALT_PICKAXE = registerItem("cobalt_pickaxe", properties -> new Item(properties.pickaxe(ModToolMaterials.COBALT, 1.0f, -2.8f)));
+    public static final Item COBALT_AXE = registerItem("cobalt_axe", properties -> new Item(properties.axe(ModToolMaterials.COBALT, 5.0f, -3.0f)));
+    public static final Item COBALT_SHOVEL = registerItem("cobalt_shovel", properties -> new Item(properties.shovel(ModToolMaterials.COBALT, 1.5f, -3.0f)));
+    public static final Item COBALT_HOE = registerItem("cobalt_hoe", properties -> new Item(properties.hoe(ModToolMaterials.COBALT, -2.0f, 0.0f)));
+    public static final Item COBALT_HELMET = registerItem("cobalt_helmet", properties -> new Item(armorProperties(properties, ModArmorMaterials.COBALT, ArmorType.HELMET)));
+    public static final Item COBALT_CHESTPLATE = registerItem("cobalt_chestplate", properties -> new Item(armorProperties(properties, ModArmorMaterials.COBALT, ArmorType.CHESTPLATE)));
+    public static final Item COBALT_LEGGINGS = registerItem("cobalt_leggings", properties -> new Item(armorProperties(properties, ModArmorMaterials.COBALT, ArmorType.LEGGINGS)));
+    public static final Item COBALT_BOOTS = registerItem("cobalt_boots", properties -> new Item(armorProperties(properties, ModArmorMaterials.COBALT, ArmorType.BOOTS)));
+
+    public static final Item AETHERIUM_SWORD = registerItem("aetherium_sword", properties -> new Item(properties.sword(ModToolMaterials.AETHERIUM, 3.0f, -2.4f)));
+    public static final Item AETHERIUM_PICKAXE = registerItem("aetherium_pickaxe", properties -> new Item(properties.pickaxe(ModToolMaterials.AETHERIUM, 1.0f, -2.8f)));
+    public static final Item AETHERIUM_AXE = registerItem("aetherium_axe", properties -> new Item(properties.axe(ModToolMaterials.AETHERIUM, 5.0f, -3.0f)));
+    public static final Item AETHERIUM_SHOVEL = registerItem("aetherium_shovel", properties -> new Item(properties.shovel(ModToolMaterials.AETHERIUM, 1.5f, -3.0f)));
+    public static final Item AETHERIUM_HOE = registerItem("aetherium_hoe", properties -> new Item(properties.hoe(ModToolMaterials.AETHERIUM, -2.0f, 0.0f)));
+    public static final Item AETHERIUM_HELMET = registerItem("aetherium_helmet", properties -> new Item(armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.HELMET)));
+    public static final Item AETHERIUM_CHESTPLATE = registerItem("aetherium_chestplate", properties -> new Item(armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.CHESTPLATE)));
+    public static final Item AETHERIUM_LEGGINGS = registerItem("aetherium_leggings", properties -> new Item(armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.LEGGINGS)));
+    public static final Item AETHERIUM_BOOTS = registerItem("aetherium_boots", properties -> new Item(armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.BOOTS)));
+
+    public static final Item BLOODSTONE_SWORD = registerItem("bloodstone_sword", properties -> new Item(properties.fireResistant().sword(ModToolMaterials.BLOODSTONE, 3.0f, -2.4f)));
+    public static final Item BLOODSTONE_PICKAXE = registerItem("bloodstone_pickaxe", properties -> new Item(properties.fireResistant().pickaxe(ModToolMaterials.BLOODSTONE, 1.0f, -2.8f)));
+    public static final Item BLOODSTONE_AXE = registerItem("bloodstone_axe", properties -> new Item(properties.fireResistant().axe(ModToolMaterials.BLOODSTONE, 5.0f, -3.0f)));
+    public static final Item BLOODSTONE_SHOVEL = registerItem("bloodstone_shovel", properties -> new Item(properties.fireResistant().shovel(ModToolMaterials.BLOODSTONE, 1.5f, -3.0f)));
+    public static final Item BLOODSTONE_HOE = registerItem("bloodstone_hoe", properties -> new Item(properties.fireResistant().hoe(ModToolMaterials.BLOODSTONE, -2.0f, 0.0f)));
+    public static final Item BLOODSTONE_HELMET = registerItem("bloodstone_helmet", properties -> new Item(armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.HELMET)));
+    public static final Item BLOODSTONE_CHESTPLATE = registerItem("bloodstone_chestplate", properties -> new Item(armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.CHESTPLATE)));
+    public static final Item BLOODSTONE_LEGGINGS = registerItem("bloodstone_leggings", properties -> new Item(armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.LEGGINGS)));
+    public static final Item BLOODSTONE_BOOTS = registerItem("bloodstone_boots", properties -> new Item(armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.BOOTS)));
+
+    public static final Item CELESTIUM_SWORD = registerItem("celestium_sword", properties -> new Item(properties.sword(ModToolMaterials.CELESTIUM, 3.0f, -2.4f)));
+    public static final Item CELESTIUM_PICKAXE = registerItem("celestium_pickaxe", properties -> new Item(properties.pickaxe(ModToolMaterials.CELESTIUM, 1.0f, -2.8f)));
+    public static final Item CELESTIUM_AXE = registerItem("celestium_axe", properties -> new Item(properties.axe(ModToolMaterials.CELESTIUM, 5.0f, -3.0f)));
+    public static final Item CELESTIUM_SHOVEL = registerItem("celestium_shovel", properties -> new Item(properties.shovel(ModToolMaterials.CELESTIUM, 1.5f, -3.0f)));
+    public static final Item CELESTIUM_HOE = registerItem("celestium_hoe", properties -> new Item(properties.hoe(ModToolMaterials.CELESTIUM, -2.0f, 0.0f)));
+    public static final Item CELESTIUM_HELMET = registerItem("celestium_helmet", properties -> new Item(armorProperties(properties, ModArmorMaterials.CELESTIUM, ArmorType.HELMET)));
+    public static final Item CELESTIUM_CHESTPLATE = registerItem("celestium_chestplate", properties -> new Item(armorProperties(properties, ModArmorMaterials.CELESTIUM, ArmorType.CHESTPLATE)));
+    public static final Item CELESTIUM_LEGGINGS = registerItem("celestium_leggings", properties -> new Item(armorProperties(properties, ModArmorMaterials.CELESTIUM, ArmorType.LEGGINGS)));
+    public static final Item CELESTIUM_BOOTS = registerItem("celestium_boots", properties -> new Item(armorProperties(properties, ModArmorMaterials.CELESTIUM, ArmorType.BOOTS)));
+
+    private static Item.Properties armorProperties(Item.Properties properties, net.minecraft.world.item.equipment.ArmorMaterial material, ArmorType type) {
+        return properties.humanoidArmor(material, ArmorType.BODY)
+                .attributes(material.createAttributes(type))
+                .enchantable(material.enchantmentValue())
+                .component(net.minecraft.core.component.DataComponents.EQUIPPABLE,
+                        net.minecraft.world.item.equipment.Equippable.builder(type.getSlot())
+                                .setEquipSound(material.equipSound())
+                                .setAsset(material.assetId())
+                                .build())
+                .stacksTo(1);
+    }
+
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, name),
                 function.apply(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, name)))));
