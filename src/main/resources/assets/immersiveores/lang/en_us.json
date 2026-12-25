@@ -211,5 +211,20 @@
   "item.immersiveores.celestium_helmet": "Celestium Helmet",
   "item.immersiveores.celestium_chestplate": "Celestium Chestplate",
   "item.immersiveores.celestium_leggings": "Celestium Leggings",
-  "item.immersiveores.celestium_boots": "Celestium Boots"
+  "item.immersiveores.celestium_boots": "Celestium Boots",
+  "item.immersiveores.mythril_hammer": "mythril Hammer",
+  "item.immersiveores.mythril_excavator": "mythril Excavator",
+  "item.immersiveores.mythril_paxel": "mythril Paxel",
+  "item.immersiveores.cobalt_hammer": "cobalt Hammer",
+  "item.immersiveores.cobalt_excavator": "cobalt Excavator",
+  "item.immersiveores.cobalt_paxel": "cobalt Paxel",
+  "item.immersiveores.aetherium_hammer": "aetherium Hammer",
+  "item.immersiveores.aetherium_excavator": "aetherium Excavator",
+  "item.immersiveores.aetherium_paxel": "aetherium Paxel",
+  "item.immersiveores.bloodstone_hammer": "bloodstone Hammer",
+  "item.immersiveores.bloodstone_excavator": "bloodstone Excavator",
+  "item.immersiveores.bloodstone_paxel": "bloodstone Paxel",
+  "item.immersiveores.celestium_hammer": "celestium Hammer",
+  "item.immersiveores.celestium_excavator": "celestium Excavator",
+  "item.immersiveores.celestium_paxel": "celestium Paxel"
 }
