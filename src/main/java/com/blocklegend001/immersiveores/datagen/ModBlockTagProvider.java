@@ -161,7 +161,7 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                         ModBlocks.RAW_VIBRANIUM_BLOCK_KEY,
                         ModBlocks.RAW_VULPUS_BLOCK_KEY,
                         ModBlocks.RAW_ENDERIUM_BLOCK_KEY,
-                        ModBlocks.MYTHRIL_ORE_KEY, ModBlocks.MYTHRIL_BLOCK_KEY, ModBlocks.COBALT_ORE_KEY, ModBlocks.COBALT_BLOCK_KEY, ModBlocks.AETHERIUM_ORE_KEY, ModBlocks.AETHERIUM_BLOCK_KEY, ModBlocks.BLOODSTONE_ORE_KEY, ModBlocks.BLOODSTONE_BLOCK_KEY, ModBlocks.CELESTIUM_ORE_KEY, ModBlocks.CELESTIUM_BLOCK_KEY);
+                        ModBlocks.AETHERIUM_ORE_KEY, ModBlocks.AETHERIUM_BLOCK_KEY, ModBlocks.BLOODSTONE_ORE_KEY, ModBlocks.BLOODSTONE_BLOCK_KEY, ModBlocks.CELESTIUM_ORE_KEY, ModBlocks.CELESTIUM_BLOCK_KEY);
 
         builder(BlockTags.INCORRECT_FOR_GOLD_TOOL)
                 .add(ModBlocks.VIBRANIUM_BLOCK_KEY,
@@ -184,8 +184,7 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                         ModBlocks.ENDERIUM_ORE_KEY,
                         ModBlocks.RAW_VIBRANIUM_BLOCK_KEY,
                         ModBlocks.RAW_VULPUS_BLOCK_KEY,
-                        ModBlocks.RAW_ENDERIUM_BLOCK_KEY,
-                        ModBlocks.AETHERIUM_ORE_KEY, ModBlocks.AETHERIUM_BLOCK_KEY, ModBlocks.BLOODSTONE_ORE_KEY, ModBlocks.BLOODSTONE_BLOCK_KEY, ModBlocks.CELESTIUM_ORE_KEY, ModBlocks.CELESTIUM_BLOCK_KEY);
+                        ModBlocks.RAW_ENDERIUM_BLOCK_KEY);
 
         builder(BlockTags.INCORRECT_FOR_NETHERITE_TOOL)
                 .add(ModBlocks.VULPUS_BLOCK_KEY,
