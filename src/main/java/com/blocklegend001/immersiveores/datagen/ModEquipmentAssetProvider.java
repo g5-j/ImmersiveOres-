@@ -44,6 +44,11 @@ public class ModEquipmentAssetProvider implements DataProvider {
                         .addLayers(EquipmentClientInfo.LayerType.HORSE_BODY,
                                 new EquipmentClientInfo.Layer(Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, "enderium")))
                         .build());
+        consumer.accept(ModArmorMaterials.MYTHRIL_KEY, EquipmentClientInfo.builder().addHumanoidLayers(Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, "mythril")).build());
+        consumer.accept(ModArmorMaterials.COBALT_KEY, EquipmentClientInfo.builder().addHumanoidLayers(Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, "cobalt")).build());
+        consumer.accept(ModArmorMaterials.AETHERIUM_KEY, EquipmentClientInfo.builder().addHumanoidLayers(Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, "aetherium")).build());
+        consumer.accept(ModArmorMaterials.BLOODSTONE_KEY, EquipmentClientInfo.builder().addHumanoidLayers(Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, "bloodstone")).build());
+        consumer.accept(ModArmorMaterials.CELESTIUM_KEY, EquipmentClientInfo.builder().addHumanoidLayers(Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, "celestium")).build());
     }
 
     @Override
