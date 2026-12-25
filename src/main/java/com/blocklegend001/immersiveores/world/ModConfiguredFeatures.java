@@ -42,6 +42,9 @@ public class ModConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> END_AETHERIUM_ORE_KEY = registerKey("end_aetherium_ore");
     public static final ResourceKey<ConfiguredFeature<?, ?>> NETHER_BLOODSTONE_ORE_KEY = registerKey("nether_bloodstone_ore");
 
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_CELESTIUM_ORE_KEY = registerKey("celestium_ore");
+
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
         HolderGetter<Block> blockLookup = context.lookup(Registries.BLOCK);
         HolderSet<Block> featuresCannotReplace = blockLookup.getOrThrow(BlockTags.FEATURES_CANNOT_REPLACE);
@@ -70,6 +73,12 @@ public class ModConfiguredFeatures {
                 OreConfiguration.target(endReplacables, ModBlocks.AETHERIUM_ORE.defaultBlockState()));
         List<OreConfiguration.TargetBlockState> bloodstoneOres = List.of(
                 OreConfiguration.target(netherReplacables, ModBlocks.BLOODSTONE_ORE.defaultBlockState()));
+
+
+        List<OreConfiguration.TargetBlockState> celestiumOres = List.of(
+                OreConfiguration.target(stoneReplacables, ModBlocks.CELESTIUM_ORE.defaultBlockState()),
+                OreConfiguration.target(deepslateReplacables, ModBlocks.CELESTIUM_ORE.defaultBlockState()));
+        register(context, OVERWORLD_CELESTIUM_ORE_KEY, Feature.ORE, new OreConfiguration(celestiumOres, 2));
 
         register(context, OVERWORLD_MYTHRIL_ORE_KEY, Feature.ORE, new OreConfiguration(mythrilOres, 5));
         register(context, OVERWORLD_COBALT_ORE_KEY, Feature.ORE, new OreConfiguration(cobaltOres, 4));
