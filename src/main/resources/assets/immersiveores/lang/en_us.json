@@ -2,33 +2,27 @@
   "item.immersiveores.raw_enderium": "Raw Enderium",
   "item.immersiveores.raw_vibranium": "Raw Vibranium",
   "item.immersiveores.raw_vulpus": "Raw Vulpus",
-
   "item.immersiveores.enderium_nugget": "Enderium Nugget",
   "item.immersiveores.vibranium_nugget": "Vibranium Nugget",
   "item.immersiveores.vulpus_nugget": "Vulpus Nugget",
-
   "item.immersiveores.enderium_stick": "Enderium Stick",
   "item.immersiveores.vibranium_stick": "Vibranium Stick",
   "item.immersiveores.vulpus_stick": "Vulpus Stick",
-
   "item.immersiveores.enderium_ingot": "Enderium Ingot",
   "item.immersiveores.vibranium_ingot": "Vibranium Ingot",
   "item.immersiveores.vulpus_ingot": "Vulpus Ingot",
-
   "item.immersiveores.enderium_block": "Enderium Block",
   "item.immersiveores.vibranium_block": "Vibranium Block",
   "item.immersiveores.vulpus_block": "Vulpus Block",
   "item.immersiveores.raw_enderium_block": "Raw Enderium Block",
   "item.immersiveores.raw_vibranium_block": "Raw Vibranium Block",
   "item.immersiveores.raw_vulpus_block": "Raw Vulpus Block",
-
   "block.immersiveores.enderium_block": "Enderium Block",
   "block.immersiveores.vibranium_block": "Vibranium Block",
   "block.immersiveores.vulpus_block": "Vulpus Block",
   "block.immersiveores.raw_enderium_block": "Raw Enderium Block",
   "block.immersiveores.raw_vibranium_block": "Raw Vibranium Block",
   "block.immersiveores.raw_vulpus_block": "Raw Vulpus Block",
-
   "item.immersiveores.enderium_pickaxe": "Enderium Pickaxe",
   "item.immersiveores.enderium_sword": "Enderium Sword",
   "item.immersiveores.enderium_bow": "Enderium Bow",
@@ -38,7 +32,6 @@
   "item.immersiveores.enderium_paxel": "Enderium Paxel",
   "item.immersiveores.enderium_hammer": "Enderium Hammer",
   "item.immersiveores.enderium_excavator": "Enderium Excavator",
-
   "item.immersiveores.vibranium_pickaxe": "Vibranium Pickaxe",
   "item.immersiveores.vibranium_sword": "Vibranium Sword",
   "item.immersiveores.vibranium_bow": "Vibranium Bow",
@@ -48,7 +41,6 @@
   "item.immersiveores.vibranium_paxel": "Vibranium Paxel",
   "item.immersiveores.vibranium_hammer": "Vibranium Hammer",
   "item.immersiveores.vibranium_excavator": "Vibranium Excavator",
-
   "item.immersiveores.vulpus_pickaxe": "Vulpus Pickaxe",
   "item.immersiveores.vulpus_sword": "Vulpus Sword",
   "item.immersiveores.vulpus_bow": "Vulpus Bow",
@@ -58,25 +50,21 @@
   "item.immersiveores.vulpus_paxel": "Vulpus Paxel",
   "item.immersiveores.vulpus_hammer": "Vulpus Hammer",
   "item.immersiveores.vulpus_excavator": "Vulpus Excavator",
-
   "item.immersiveores.enderium_helmet": "Enderium Helmet",
   "item.immersiveores.enderium_chestplate": "Enderium Chestplate",
   "item.immersiveores.enderium_leggings": "Enderium Leggings",
   "item.immersiveores.enderium_boots": "Enderium Boots",
   "item.immersiveores.enderium_horse_armor": "Enderium Horse Armor",
-
   "item.immersiveores.vibranium_helmet": "Vibranium Helmet",
   "item.immersiveores.vibranium_chestplate": "Vibranium Chestplate",
   "item.immersiveores.vibranium_leggings": "Vibranium Leggings",
   "item.immersiveores.vibranium_boots": "Vibranium Boots",
   "item.immersiveores.vibranium_horse_armor": "Vibranium Horse Armor",
-
   "item.immersiveores.vulpus_helmet": "Vulpus Helmet",
   "item.immersiveores.vulpus_chestplate": "Vulpus Chestplate",
   "item.immersiveores.vulpus_leggings": "Vulpus Leggings",
   "item.immersiveores.vulpus_boots": "Vulpus Boots",
   "item.immersiveores.vulpus_horse_armor": "Vulpus Horse Armor",
-
   "tooltip.immersiveores.enderiumore.tooltip": "Can only be found in the End",
   "tooltip.immersiveores.vibraniumore.tooltip": "Can only be found in the Overworld",
   "tooltip.immersiveores.vulpusore.tooltip": "Can only be found in the Nether",
@@ -114,25 +102,20 @@
   "tooltip.immersiveores.breakvibranium.tooltip": "Need Netherite Pickaxe or better to break it",
   "tooltip.immersiveores.breakvulpus.tooltip": "Need Vibranium Pickaxe or better to break it",
   "tooltip.immersiveores.breakenderium.tooltip": "Need Vulpus Pickaxe to break it",
-
   "item.immersiveores.enderium_ore": "Enderium Ore",
   "item.immersiveores.vibranium_ore": "Vibranium Ore",
   "item.immersiveores.vulpus_ore": "Vulpus Ore",
-
   "block.immersiveores.enderium_ore": "Enderium Ore",
   "block.immersiveores.vibranium_ore": "Vibranium Ore",
   "block.immersiveores.vulpus_ore": "Vulpus Ore",
-
   "advancement.immersiveores.root.title": "Immersive Ores",
   "advancement.immersiveores.root.descrption": "Embark on your journey with the discovery of Immersive Ores. Start collecting and crafting with the powerful resources hidden beneath the surface",
-
   "advancement.immersiveores.vibraniumtools.title": "Master of Vibranium Tools",
   "advancement.immersiveores.vibraniumtools.descrption": "Craft a complete set of Vibranium tools. Harness the unparalleled strength of Vibranium to enhance your mining and crafting capabilities",
   "advancement.immersiveores.vibraniumarmor.title": "Vibranium Armor Forge",
   "advancement.immersiveores.vibraniumarmor.descrption": "Forge a full set of Vibranium armor. Equip yourself with the ultimate protection and resilience offered by Vibranium",
   "advancement.immersiveores.vibraniumspecialtools.title": "Vibranium Specialist",
   "advancement.immersiveores.vibraniumspecialtools.descrption": "Craft all the special Vibranium tools, including the Vibranium Hammer, Paxel, and Excavator. Achieve mastery over these extraordinary tools for unparalleled efficiency",
-
   "advancement.immersiveores.vulpus.title": "Vulpus Ingot Discovery",
   "advancement.immersiveores.vulpus.descrption": "Discover and collect the elusive Vulpus ingot. Begin your adventure with this mysterious and powerful resource",
   "advancement.immersiveores.vulpustools.title": "Craftsman of Vulpus Tools",
@@ -141,7 +124,6 @@
   "advancement.immersiveores.vulpusarmor.descrption": "Forge a complete set of Vulpus armor. Shield yourself with the formidable defense provided by Vulpus",
   "advancement.immersiveores.vulpusspecialtools.title": "Vulpus Tool Expert",
   "advancement.immersiveores.vulpusspecialtools.descrption": "Craft all special Vulpus tools, including the Vulpus Hammer, Paxel, and Excavator. Achieve expertise with these exceptional tools for superior performance",
-
   "advancement.immersiveores.enderium.title": "Enderium Ingot Discovery",
   "advancement.immersiveores.enderium.descrption": "Uncover and gather the rare Enderium ingot. Unlock the potential of this enigmatic material to begin the last chapter in your adventure",
   "advancement.immersiveores.enderiumtools.title": "Artisan of Enderium Tools",
@@ -150,9 +132,35 @@
   "advancement.immersiveores.enderiumarmor.descrption": "Forge a full set of Enderium armor. Equip yourself with the mystical defense and durability of Enderium",
   "advancement.immersiveores.enderiumspecialtools.title": "Enderium Tool Master",
   "advancement.immersiveores.enderiumspecialtools.descrption": "Craft all special Enderium tools, including the Enderium Hammer, Paxel, and Excavator. Master these advanced tools for exceptional efficiency and capability",
-
   "key.category.immersiveores.showoutline": "Immersive Ores",
   "key.immersiveores.showoutline": "Enable/Disable Outline",
-
-  "itemGroup.immersiveorestab": "Immersive Ores"
+  "itemGroup.immersiveorestab": "Immersive Ores",
+  "item.immersiveores.raw_mythril": "Raw Mythril",
+  "item.immersiveores.mythril_ingot": "Mythril Ingot",
+  "item.immersiveores.mythril_ore": "Mythril Ore",
+  "block.immersiveores.mythril_ore": "Mythril Ore",
+  "item.immersiveores.mythril_block": "Mythril Block",
+  "block.immersiveores.mythril_block": "Mythril Block",
+  "tooltip.immersiveores.mythril_ore.tooltip": "A rare Mythril deposit",
+  "item.immersiveores.raw_cobalt": "Raw Cobalt",
+  "item.immersiveores.cobalt_ingot": "Cobalt Ingot",
+  "item.immersiveores.cobalt_ore": "Cobalt Ore",
+  "block.immersiveores.cobalt_ore": "Cobalt Ore",
+  "item.immersiveores.cobalt_block": "Cobalt Block",
+  "block.immersiveores.cobalt_block": "Cobalt Block",
+  "tooltip.immersiveores.cobalt_ore.tooltip": "A rare Cobalt deposit",
+  "item.immersiveores.raw_aetherium": "Raw Aetherium",
+  "item.immersiveores.aetherium_ingot": "Aetherium Ingot",
+  "item.immersiveores.aetherium_ore": "Aetherium Ore",
+  "block.immersiveores.aetherium_ore": "Aetherium Ore",
+  "item.immersiveores.aetherium_block": "Aetherium Block",
+  "block.immersiveores.aetherium_block": "Aetherium Block",
+  "tooltip.immersiveores.aetherium_ore.tooltip": "A rare Aetherium deposit",
+  "item.immersiveores.raw_bloodstone": "Raw Bloodstone",
+  "item.immersiveores.bloodstone_ingot": "Bloodstone Ingot",
+  "item.immersiveores.bloodstone_ore": "Bloodstone Ore",
+  "block.immersiveores.bloodstone_ore": "Bloodstone Ore",
+  "item.immersiveores.bloodstone_block": "Bloodstone Block",
+  "block.immersiveores.bloodstone_block": "Bloodstone Block",
+  "tooltip.immersiveores.bloodstone_ore.tooltip": "A rare Bloodstone deposit"
 }
