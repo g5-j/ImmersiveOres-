@@ -24,6 +24,17 @@ import java.util.function.Function;
 
 public class ModItems {
 
+
+    // New mineral materials
+    public static final Item RAW_MYTHRIL = registerItem("raw_mythril", Item::new);
+    public static final Item MYTHRIL_INGOT = registerItem("mythril_ingot", Item::new);
+    public static final Item RAW_COBALT = registerItem("raw_cobalt", Item::new);
+    public static final Item COBALT_INGOT = registerItem("cobalt_ingot", Item::new);
+    public static final Item RAW_AETHERIUM = registerItem("raw_aetherium", Item::new);
+    public static final Item AETHERIUM_INGOT = registerItem("aetherium_ingot", Item::new);
+    public static final Item RAW_BLOODSTONE = registerItem("raw_bloodstone", Item::new);
+    public static final Item BLOODSTONE_INGOT = registerItem("bloodstone_ingot", Item::new);
+
     //RAW
     public static final Item RAW_VIBRANIUM = registerItem("raw_vibranium",
             properties ->  new ColoredItem(properties.fireResistant(), ChatFormatting.LIGHT_PURPLE));
