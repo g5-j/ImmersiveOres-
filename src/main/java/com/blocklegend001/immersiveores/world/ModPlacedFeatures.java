@@ -30,9 +30,16 @@ public class ModPlacedFeatures {
     public static final ResourceKey<PlacedFeature> AETHERIUM_ORE_PLACED_KEY = registerKey("aetherium_ore_placed");
     public static final ResourceKey<PlacedFeature> BLOODSTONE_ORE_PLACED_KEY = registerKey("bloodstone_ore_placed");
 
+
+    public static final ResourceKey<PlacedFeature> CELESTIUM_ORE_PLACED_KEY = registerKey("celestium_ore_placed");
+
     public static void bootstrap(BootstrapContext<PlacedFeature> context) {
         var configuredFeatureRegistryEntryLookup = context.lookup(Registries.CONFIGURED_FEATURE);
                 
+
+
+        register(context, CELESTIUM_ORE_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModConfiguredFeatures.OVERWORLD_CELESTIUM_ORE_KEY),
+                ModOrePlacement.rareOrePlacement(72, HeightRangePlacement.triangle(VerticalAnchor.absolute(-56), VerticalAnchor.absolute(16))));
 
         register(context, MYTHRIL_ORE_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModConfiguredFeatures.OVERWORLD_MYTHRIL_ORE_KEY),
                 ModOrePlacement.commonOrePlacement(5, HeightRangePlacement.triangle(VerticalAnchor.absolute(-48), VerticalAnchor.absolute(64))));
