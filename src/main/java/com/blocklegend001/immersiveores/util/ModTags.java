@@ -39,6 +39,12 @@ public class ModTags {
 
         public static final TagKey<Block> INCORRECT_FOR_ENDERIUM_TOOL = createTag("incorrect_for_enderium_tool");
 
+        public static final TagKey<Block> MYTHRIL_PAXEL_MINEABLE = createTag("mineable/mythril_paxel");
+        public static final TagKey<Block> COBALT_PAXEL_MINEABLE = createTag("mineable/cobalt_paxel");
+        public static final TagKey<Block> AETHERIUM_PAXEL_MINEABLE = createTag("mineable/aetherium_paxel");
+        public static final TagKey<Block> BLOODSTONE_PAXEL_MINEABLE = createTag("mineable/bloodstone_paxel");
+        public static final TagKey<Block> CELESTIUM_PAXEL_MINEABLE = createTag("mineable/celestium_paxel");
+
         private static TagKey<Block> createTag(String name) {
             return TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, name));
         }
