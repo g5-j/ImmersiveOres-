@@ -37,6 +37,9 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
 
         dropSelf(ModBlocks.CELESTIUM_BLOCK);
         add(ModBlocks.CELESTIUM_ORE, createOreDrop(ModBlocks.CELESTIUM_ORE, ModItems.RAW_CELESTIUM));
+        add(ModBlocks.MYTHRIL_DEEPSLATE_ORE, createOreDrop(ModBlocks.MYTHRIL_DEEPSLATE_ORE, ModItems.RAW_MYTHRIL));
+        add(ModBlocks.COBALT_DEEPSLATE_ORE, createOreDrop(ModBlocks.COBALT_DEEPSLATE_ORE, ModItems.RAW_COBALT));
+        add(ModBlocks.CELESTIUM_DEEPSLATE_ORE, createOreDrop(ModBlocks.CELESTIUM_DEEPSLATE_ORE, ModItems.RAW_CELESTIUM));
     }
 }
 
