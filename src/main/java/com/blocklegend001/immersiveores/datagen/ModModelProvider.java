@@ -25,6 +25,14 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.createTrivialCube(ModBlocks.VULPUS_BLOCK);
         blockStateModelGenerator.createTrivialCube(ModBlocks.VULPUS_ORE);
         blockStateModelGenerator.createTrivialCube(ModBlocks.RAW_VULPUS_BLOCK);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.MYTHRIL_ORE);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.MYTHRIL_BLOCK);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.COBALT_ORE);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.COBALT_BLOCK);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.AETHERIUM_ORE);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.AETHERIUM_BLOCK);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.BLOODSTONE_ORE);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.BLOODSTONE_BLOCK);
     }
 
     @Override
@@ -85,5 +93,13 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.generateTrimmableItem(ModItems.ENDERIUM_CHESTPLATE, ModArmorMaterials.ENDERIUM_KEY, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
         itemModelGenerator.generateTrimmableItem(ModItems.ENDERIUM_LEGGINGS, ModArmorMaterials.ENDERIUM_KEY, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false);
         itemModelGenerator.generateTrimmableItem(ModItems.ENDERIUM_BOOTS, ModArmorMaterials.ENDERIUM_KEY, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
+        itemModelGenerator.generateFlatItem(ModItems.RAW_MYTHRIL, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.MYTHRIL_INGOT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.RAW_COBALT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.COBALT_INGOT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.RAW_AETHERIUM, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.AETHERIUM_INGOT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.RAW_BLOODSTONE, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.BLOODSTONE_INGOT, ModelTemplates.FLAT_ITEM);
     }
 }
