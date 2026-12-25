@@ -487,6 +487,10 @@ public class ModItemTagProvider extends FabricTagsProvider.ItemTagsProvider {
                 ModItems.VULPUS_PAXEL,
                 ModItems.ENDERIUM_PAXEL));
 
+
+        builder(ConventionalItemTags.INGOTS).addAll(keys(ModItems.MYTHRIL_INGOT, ModItems.COBALT_INGOT, ModItems.AETHERIUM_INGOT, ModItems.BLOODSTONE_INGOT));
+        builder(ConventionalItemTags.RAW_MATERIALS).addAll(keys(ModItems.RAW_MYTHRIL, ModItems.RAW_COBALT, ModItems.RAW_AETHERIUM, ModItems.RAW_BLOODSTONE));
+
         //Repairs Material
         builder(ModTags.Items.VIBRANIUM_REPAIRS).addAll(keys(ModItems.VIBRANIUM_INGOT));
         builder(ModTags.Items.VULPUS_REPAIRS).addAll(keys(ModItems.VULPUS_INGOT));
