@@ -93,7 +93,9 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
         builder(ConventionalBlockTags.ORES)
                 .add(ModBlocks.VIBRANIUM_ORE_KEY,
                         ModBlocks.VULPUS_ORE_KEY,
-                        ModBlocks.ENDERIUM_ORE_KEY);
+                        ModBlocks.ENDERIUM_ORE_KEY,
+                        ModBlocks.MYTHRIL_ORE_KEY, ModBlocks.COBALT_ORE_KEY,
+                        ModBlocks.AETHERIUM_ORE_KEY, ModBlocks.BLOODSTONE_ORE_KEY);
 
         builder(BlockTags.INCORRECT_FOR_WOODEN_TOOL)
                 .add(ModBlocks.VIBRANIUM_BLOCK_KEY,
