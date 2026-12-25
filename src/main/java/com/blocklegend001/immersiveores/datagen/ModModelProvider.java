@@ -26,14 +26,17 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.createTrivialCube(ModBlocks.VULPUS_ORE);
         blockStateModelGenerator.createTrivialCube(ModBlocks.RAW_VULPUS_BLOCK);
         blockStateModelGenerator.createTrivialCube(ModBlocks.MYTHRIL_ORE);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.MYTHRIL_DEEPSLATE_ORE);
         blockStateModelGenerator.createTrivialCube(ModBlocks.MYTHRIL_BLOCK);
         blockStateModelGenerator.createTrivialCube(ModBlocks.COBALT_ORE);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.COBALT_DEEPSLATE_ORE);
         blockStateModelGenerator.createTrivialCube(ModBlocks.COBALT_BLOCK);
         blockStateModelGenerator.createTrivialCube(ModBlocks.AETHERIUM_ORE);
         blockStateModelGenerator.createTrivialCube(ModBlocks.AETHERIUM_BLOCK);
         blockStateModelGenerator.createTrivialCube(ModBlocks.BLOODSTONE_ORE);
         blockStateModelGenerator.createTrivialCube(ModBlocks.BLOODSTONE_BLOCK);
         blockStateModelGenerator.createTrivialCube(ModBlocks.CELESTIUM_ORE);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.CELESTIUM_DEEPSLATE_ORE);
         blockStateModelGenerator.createTrivialCube(ModBlocks.CELESTIUM_BLOCK);
     }
 
