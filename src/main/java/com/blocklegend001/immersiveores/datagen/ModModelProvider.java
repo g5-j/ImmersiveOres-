@@ -33,6 +33,8 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.createTrivialCube(ModBlocks.AETHERIUM_BLOCK);
         blockStateModelGenerator.createTrivialCube(ModBlocks.BLOODSTONE_ORE);
         blockStateModelGenerator.createTrivialCube(ModBlocks.BLOODSTONE_BLOCK);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.CELESTIUM_ORE);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.CELESTIUM_BLOCK);
     }
 
     @Override
@@ -101,5 +103,7 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.generateFlatItem(ModItems.AETHERIUM_INGOT, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(ModItems.RAW_BLOODSTONE, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(ModItems.BLOODSTONE_INGOT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.RAW_CELESTIUM, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.CELESTIUM_INGOT, ModelTemplates.FLAT_ITEM);
     }
 }
