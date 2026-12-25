@@ -645,6 +645,19 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .requires(ModBlocks.BLOODSTONE_BLOCK)
                         .unlockedBy("has_bloodstone_block", has(ModBlocks.BLOODSTONE_BLOCK))
                         .save(output, "immersiveores:bloodstone_ingot_from_block");
+
+                oreSmelting(List.of(ModItems.RAW_CELESTIUM, ModBlocks.CELESTIUM_ORE), RecipeCategory.MISC, ModItems.CELESTIUM_INGOT,
+                        1.0f, 200, "immersiveores:celestium_ingot_from_smelting");
+                oreBlasting(List.of(ModItems.RAW_CELESTIUM, ModBlocks.CELESTIUM_ORE), RecipeCategory.MISC, ModItems.CELESTIUM_INGOT,
+                        1.0f, 100, "immersiveores:celestium_ingot_from_blasting");
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CELESTIUM_BLOCK)
+                        .define('I', ModItems.CELESTIUM_INGOT)
+                        .pattern("III").pattern("III").pattern("III")
+                        .unlockedBy("has_celestium_ingot", has(ModItems.CELESTIUM_INGOT)).save(output);
+                shapeless(RecipeCategory.MISC, ModItems.CELESTIUM_INGOT, 9)
+                        .requires(ModBlocks.CELESTIUM_BLOCK)
+                        .unlockedBy("has_celestium_block", has(ModBlocks.CELESTIUM_BLOCK))
+                        .save(output, "immersiveores:celestium_ingot_from_block");
             }
         };
     }
