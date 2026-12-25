@@ -36,6 +36,12 @@ public class ModConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> VULPUS_GEODE_KEY = registerKey("vulpus_geode");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ENDERIUM_GEODE_KEY = registerKey("enderium_geode");
 
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_MYTHRIL_ORE_KEY = registerKey("mythril_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_COBALT_ORE_KEY = registerKey("cobalt_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> END_AETHERIUM_ORE_KEY = registerKey("end_aetherium_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> NETHER_BLOODSTONE_ORE_KEY = registerKey("nether_bloodstone_ore");
+
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
         HolderGetter<Block> blockLookup = context.lookup(Registries.BLOCK);
         HolderSet<Block> featuresCannotReplace = blockLookup.getOrThrow(BlockTags.FEATURES_CANNOT_REPLACE);
@@ -51,6 +57,24 @@ public class ModConfiguredFeatures {
                 ModBlocks.VULPUS_ORE.defaultBlockState()));
         List<OreConfiguration.TargetBlockState> endEnderiumOres = List.of(OreConfiguration.target(endReplacables,
                 ModBlocks.ENDERIUM_ORE.defaultBlockState()));
+
+
+        RuleTest stoneReplacables = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
+        List<OreConfiguration.TargetBlockState> mythrilOres = List.of(
+                OreConfiguration.target(stoneReplacables, ModBlocks.MYTHRIL_ORE.defaultBlockState()),
+                OreConfiguration.target(deepslateReplacables, ModBlocks.MYTHRIL_ORE.defaultBlockState()));
+        List<OreConfiguration.TargetBlockState> cobaltOres = List.of(
+                OreConfiguration.target(stoneReplacables, ModBlocks.COBALT_ORE.defaultBlockState()),
+                OreConfiguration.target(deepslateReplacables, ModBlocks.COBALT_ORE.defaultBlockState()));
+        List<OreConfiguration.TargetBlockState> aetheriumOres = List.of(
+                OreConfiguration.target(endReplacables, ModBlocks.AETHERIUM_ORE.defaultBlockState()));
+        List<OreConfiguration.TargetBlockState> bloodstoneOres = List.of(
+                OreConfiguration.target(netherReplacables, ModBlocks.BLOODSTONE_ORE.defaultBlockState()));
+
+        register(context, OVERWORLD_MYTHRIL_ORE_KEY, Feature.ORE, new OreConfiguration(mythrilOres, 5));
+        register(context, OVERWORLD_COBALT_ORE_KEY, Feature.ORE, new OreConfiguration(cobaltOres, 4));
+        register(context, END_AETHERIUM_ORE_KEY, Feature.ORE, new OreConfiguration(aetheriumOres, 4));
+        register(context, NETHER_BLOODSTONE_ORE_KEY, Feature.ORE, new OreConfiguration(bloodstoneOres, 4));
 
         register(context, OVERWORLD_VIBRANIUM_ORE_KEY, Feature.ORE, new OreConfiguration(overworldVibraniumOres, 5));
         register(context, NETHER_VULPUS_ORE_KEY, Feature.ORE, new OreConfiguration(netherVulpusOres, 4));
