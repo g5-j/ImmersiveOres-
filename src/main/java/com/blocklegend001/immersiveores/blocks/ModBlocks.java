@@ -62,6 +62,36 @@ public class ModBlocks {
             properties -> new EnderiumOre(properties.strength(6f, 1200.0F).requiresCorrectToolForDrops()));
 
 
+
+    // New mineral families
+    public static final ResourceKey<Block> MYTHRIL_ORE_KEY = blockKey("mythril_ore");
+    public static final Block MYTHRIL_ORE = registerBlock(MYTHRIL_ORE_KEY,
+            properties -> new Block(properties.strength(3.5f, 6.0f).requiresCorrectToolForDrops()));
+    public static final ResourceKey<Block> MYTHRIL_BLOCK_KEY = blockKey("mythril_block");
+    public static final Block MYTHRIL_BLOCK = registerBlock(MYTHRIL_BLOCK_KEY,
+            properties -> new Block(properties.strength(5.0f, 9.0f).requiresCorrectToolForDrops()));
+
+    public static final ResourceKey<Block> COBALT_ORE_KEY = blockKey("cobalt_ore");
+    public static final Block COBALT_ORE = registerBlock(COBALT_ORE_KEY,
+            properties -> new Block(properties.strength(3.0f, 6.0f).requiresCorrectToolForDrops()));
+    public static final ResourceKey<Block> COBALT_BLOCK_KEY = blockKey("cobalt_block");
+    public static final Block COBALT_BLOCK = registerBlock(COBALT_BLOCK_KEY,
+            properties -> new Block(properties.strength(5.0f, 9.0f).requiresCorrectToolForDrops()));
+
+    public static final ResourceKey<Block> AETHERIUM_ORE_KEY = blockKey("aetherium_ore");
+    public static final Block AETHERIUM_ORE = registerBlock(AETHERIUM_ORE_KEY,
+            properties -> new Block(properties.strength(5.0f, 12.0f).requiresCorrectToolForDrops()));
+    public static final ResourceKey<Block> AETHERIUM_BLOCK_KEY = blockKey("aetherium_block");
+    public static final Block AETHERIUM_BLOCK = registerBlock(AETHERIUM_BLOCK_KEY,
+            properties -> new Block(properties.strength(7.0f, 1200.0f).requiresCorrectToolForDrops()));
+
+    public static final ResourceKey<Block> BLOODSTONE_ORE_KEY = blockKey("bloodstone_ore");
+    public static final Block BLOODSTONE_ORE = registerBlock(BLOODSTONE_ORE_KEY,
+            properties -> new Block(properties.strength(4.0f, 8.0f).requiresCorrectToolForDrops()));
+    public static final ResourceKey<Block> BLOODSTONE_BLOCK_KEY = blockKey("bloodstone_block");
+    public static final Block BLOODSTONE_BLOCK = registerBlock(BLOODSTONE_BLOCK_KEY,
+            properties -> new Block(properties.strength(6.0f, 1200.0f).requiresCorrectToolForDrops()));
+
     private static ResourceKey<Block> blockKey(String name) {
         return ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, name));
     }
