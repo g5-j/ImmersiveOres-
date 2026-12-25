@@ -162,5 +162,9 @@
   "block.immersiveores.bloodstone_ore": "Bloodstone Ore",
   "item.immersiveores.bloodstone_block": "Bloodstone Block",
   "block.immersiveores.bloodstone_block": "Bloodstone Block",
-  "tooltip.immersiveores.bloodstone_ore.tooltip": "A rare Bloodstone deposit"
+  "tooltip.immersiveores.bloodstone_ore.tooltip": "A rare Bloodstone deposit",
+  "item.immersiveores.raw_celestium": "Raw Celestium",
+  "item.immersiveores.celestium_ingot": "Celestium Ingot",
+  "block.immersiveores.celestium_ore": "Celestium Ore",
+  "block.immersiveores.celestium_block": "Celestium Block"
 }
