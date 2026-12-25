@@ -226,5 +226,8 @@
   "item.immersiveores.bloodstone_paxel": "bloodstone Paxel",
   "item.immersiveores.celestium_hammer": "celestium Hammer",
   "item.immersiveores.celestium_excavator": "celestium Excavator",
-  "item.immersiveores.celestium_paxel": "celestium Paxel"
+  "item.immersiveores.celestium_paxel": "celestium Paxel",
+  "block.immersiveores.deepslate_mythril_ore": "Deepslate Mythril Ore",
+  "block.immersiveores.deepslate_cobalt_ore": "Deepslate Cobalt Ore",
+  "block.immersiveores.deepslate_celestium_ore": "Deepslate Celestium Ore"
 }
