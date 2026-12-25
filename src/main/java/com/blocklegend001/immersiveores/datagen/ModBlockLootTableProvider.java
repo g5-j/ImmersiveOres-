@@ -35,6 +35,8 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         add(ModBlocks.AETHERIUM_ORE, createOreDrop(ModBlocks.AETHERIUM_ORE, ModItems.RAW_AETHERIUM));
         add(ModBlocks.BLOODSTONE_ORE, createOreDrop(ModBlocks.BLOODSTONE_ORE, ModItems.RAW_BLOODSTONE));
 
+        dropSelf(ModBlocks.CELESTIUM_BLOCK);
+        add(ModBlocks.CELESTIUM_ORE, createOreDrop(ModBlocks.CELESTIUM_ORE, ModItems.RAW_CELESTIUM));
     }
 }
 
