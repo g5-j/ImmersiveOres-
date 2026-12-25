@@ -495,5 +495,50 @@ public class ModItemTagProvider extends FabricTagsProvider.ItemTagsProvider {
         builder(ModTags.Items.VIBRANIUM_REPAIRS).addAll(keys(ModItems.VIBRANIUM_INGOT));
         builder(ModTags.Items.VULPUS_REPAIRS).addAll(keys(ModItems.VULPUS_INGOT));
         builder(ModTags.Items.ENDERIUM_REPAIRS).addAll(keys(ModItems.ENDERIUM_INGOT));
+
+        builder(ModTags.Items.MYTHRIL_REPAIRS).addAll(keys(ModItems.MYTHRIL_INGOT));
+        builder(ItemTags.HEAD_ARMOR).addAll(keys(ModItems.MYTHRIL_HELMET));
+        builder(ItemTags.CHEST_ARMOR).addAll(keys(ModItems.MYTHRIL_CHESTPLATE));
+        builder(ItemTags.LEG_ARMOR).addAll(keys(ModItems.MYTHRIL_LEGGINGS));
+        builder(ItemTags.FOOT_ARMOR).addAll(keys(ModItems.MYTHRIL_BOOTS));
+        builder(ItemTags.TRIMMABLE_ARMOR).addAll(keys(ModItems.MYTHRIL_HELMET, ModItems.MYTHRIL_CHESTPLATE, ModItems.MYTHRIL_LEGGINGS, ModItems.MYTHRIL_BOOTS));
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.MYTHRIL_HELMET, ModItems.MYTHRIL_CHESTPLATE, ModItems.MYTHRIL_LEGGINGS, ModItems.MYTHRIL_BOOTS, ModItems.MYTHRIL_SWORD, ModItems.MYTHRIL_PICKAXE, ModItems.MYTHRIL_AXE, ModItems.MYTHRIL_SHOVEL, ModItems.MYTHRIL_HOE));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.MYTHRIL_SWORD, ModItems.MYTHRIL_AXE));
+
+        builder(ModTags.Items.COBALT_REPAIRS).addAll(keys(ModItems.COBALT_INGOT));
+        builder(ItemTags.HEAD_ARMOR).addAll(keys(ModItems.COBALT_HELMET));
+        builder(ItemTags.CHEST_ARMOR).addAll(keys(ModItems.COBALT_CHESTPLATE));
+        builder(ItemTags.LEG_ARMOR).addAll(keys(ModItems.COBALT_LEGGINGS));
+        builder(ItemTags.FOOT_ARMOR).addAll(keys(ModItems.COBALT_BOOTS));
+        builder(ItemTags.TRIMMABLE_ARMOR).addAll(keys(ModItems.COBALT_HELMET, ModItems.COBALT_CHESTPLATE, ModItems.COBALT_LEGGINGS, ModItems.COBALT_BOOTS));
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.COBALT_HELMET, ModItems.COBALT_CHESTPLATE, ModItems.COBALT_LEGGINGS, ModItems.COBALT_BOOTS, ModItems.COBALT_SWORD, ModItems.COBALT_PICKAXE, ModItems.COBALT_AXE, ModItems.COBALT_SHOVEL, ModItems.COBALT_HOE));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.COBALT_SWORD, ModItems.COBALT_AXE));
+
+        builder(ModTags.Items.AETHERIUM_REPAIRS).addAll(keys(ModItems.AETHERIUM_INGOT));
+        builder(ItemTags.HEAD_ARMOR).addAll(keys(ModItems.AETHERIUM_HELMET));
+        builder(ItemTags.CHEST_ARMOR).addAll(keys(ModItems.AETHERIUM_CHESTPLATE));
+        builder(ItemTags.LEG_ARMOR).addAll(keys(ModItems.AETHERIUM_LEGGINGS));
+        builder(ItemTags.FOOT_ARMOR).addAll(keys(ModItems.AETHERIUM_BOOTS));
+        builder(ItemTags.TRIMMABLE_ARMOR).addAll(keys(ModItems.AETHERIUM_HELMET, ModItems.AETHERIUM_CHESTPLATE, ModItems.AETHERIUM_LEGGINGS, ModItems.AETHERIUM_BOOTS));
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.AETHERIUM_HELMET, ModItems.AETHERIUM_CHESTPLATE, ModItems.AETHERIUM_LEGGINGS, ModItems.AETHERIUM_BOOTS, ModItems.AETHERIUM_SWORD, ModItems.AETHERIUM_PICKAXE, ModItems.AETHERIUM_AXE, ModItems.AETHERIUM_SHOVEL, ModItems.AETHERIUM_HOE));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.AETHERIUM_SWORD, ModItems.AETHERIUM_AXE));
+
+        builder(ModTags.Items.BLOODSTONE_REPAIRS).addAll(keys(ModItems.BLOODSTONE_INGOT));
+        builder(ItemTags.HEAD_ARMOR).addAll(keys(ModItems.BLOODSTONE_HELMET));
+        builder(ItemTags.CHEST_ARMOR).addAll(keys(ModItems.BLOODSTONE_CHESTPLATE));
+        builder(ItemTags.LEG_ARMOR).addAll(keys(ModItems.BLOODSTONE_LEGGINGS));
+        builder(ItemTags.FOOT_ARMOR).addAll(keys(ModItems.BLOODSTONE_BOOTS));
+        builder(ItemTags.TRIMMABLE_ARMOR).addAll(keys(ModItems.BLOODSTONE_HELMET, ModItems.BLOODSTONE_CHESTPLATE, ModItems.BLOODSTONE_LEGGINGS, ModItems.BLOODSTONE_BOOTS));
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.BLOODSTONE_HELMET, ModItems.BLOODSTONE_CHESTPLATE, ModItems.BLOODSTONE_LEGGINGS, ModItems.BLOODSTONE_BOOTS, ModItems.BLOODSTONE_SWORD, ModItems.BLOODSTONE_PICKAXE, ModItems.BLOODSTONE_AXE, ModItems.BLOODSTONE_SHOVEL, ModItems.BLOODSTONE_HOE));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.BLOODSTONE_SWORD, ModItems.BLOODSTONE_AXE));
+
+        builder(ModTags.Items.CELESTIUM_REPAIRS).addAll(keys(ModItems.CELESTIUM_INGOT));
+        builder(ItemTags.HEAD_ARMOR).addAll(keys(ModItems.CELESTIUM_HELMET));
+        builder(ItemTags.CHEST_ARMOR).addAll(keys(ModItems.CELESTIUM_CHESTPLATE));
+        builder(ItemTags.LEG_ARMOR).addAll(keys(ModItems.CELESTIUM_LEGGINGS));
+        builder(ItemTags.FOOT_ARMOR).addAll(keys(ModItems.CELESTIUM_BOOTS));
+        builder(ItemTags.TRIMMABLE_ARMOR).addAll(keys(ModItems.CELESTIUM_HELMET, ModItems.CELESTIUM_CHESTPLATE, ModItems.CELESTIUM_LEGGINGS, ModItems.CELESTIUM_BOOTS));
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.CELESTIUM_HELMET, ModItems.CELESTIUM_CHESTPLATE, ModItems.CELESTIUM_LEGGINGS, ModItems.CELESTIUM_BOOTS, ModItems.CELESTIUM_SWORD, ModItems.CELESTIUM_PICKAXE, ModItems.CELESTIUM_AXE, ModItems.CELESTIUM_SHOVEL, ModItems.CELESTIUM_HOE));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.CELESTIUM_SWORD, ModItems.CELESTIUM_AXE));
     }
 }
