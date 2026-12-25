@@ -150,5 +150,20 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.generateTrimmableItem(ModItems.CELESTIUM_CHESTPLATE, ModArmorMaterials.CELESTIUM_KEY, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
         itemModelGenerator.generateTrimmableItem(ModItems.CELESTIUM_LEGGINGS, ModArmorMaterials.CELESTIUM_KEY, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false);
         itemModelGenerator.generateTrimmableItem(ModItems.CELESTIUM_BOOTS, ModArmorMaterials.CELESTIUM_KEY, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
+        itemModelGenerator.generateFlatItem(ModItems.MYTHRIL_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.MYTHRIL_EXCAVATOR, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.MYTHRIL_PAXEL, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.COBALT_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.COBALT_EXCAVATOR, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.COBALT_PAXEL, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.AETHERIUM_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.AETHERIUM_EXCAVATOR, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.AETHERIUM_PAXEL, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.BLOODSTONE_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.BLOODSTONE_EXCAVATOR, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.BLOODSTONE_PAXEL, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.CELESTIUM_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.CELESTIUM_EXCAVATOR, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.CELESTIUM_PAXEL, ModelTemplates.FLAT_HANDHELD_ITEM);
     }
 }
