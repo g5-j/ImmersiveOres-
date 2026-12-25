@@ -21,7 +21,7 @@ public class AetheriumArmor extends Item {
     @Override
     public void inventoryTick(ItemStack stack, ServerLevel level, Entity entity, @Nullable EquipmentSlot slot) {
         super.inventoryTick(stack, level, entity, slot);
-        if (!(entity instanceof Player player) || level.dimension() != Level.END) {
+        if (!(entity instanceof Player player) || !level.dimension().equals(Level.END)) {
             return;
         }
 
