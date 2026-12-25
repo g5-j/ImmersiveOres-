@@ -8,6 +8,7 @@ import com.blocklegend001.immersiveores.item.custom.enderium.*;
 import com.blocklegend001.immersiveores.item.custom.vibranium.*;
 import com.blocklegend001.immersiveores.item.custom.vulpus.*;
 import com.blocklegend001.immersiveores.util.color.ColoredItem;
+import com.blocklegend001.immersiveores.util.ModTags;
 import com.blocklegend001.immersiveores.util.tools.bow.BowTiers;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.Registry;
@@ -309,6 +310,27 @@ public class ModItems {
     public static final Item CELESTIUM_CHESTPLATE = registerItem("celestium_chestplate", properties -> new Item(armorProperties(properties, ModArmorMaterials.CELESTIUM, ArmorType.CHESTPLATE)));
     public static final Item CELESTIUM_LEGGINGS = registerItem("celestium_leggings", properties -> new Item(armorProperties(properties, ModArmorMaterials.CELESTIUM, ArmorType.LEGGINGS)));
     public static final Item CELESTIUM_BOOTS = registerItem("celestium_boots", properties -> new Item(armorProperties(properties, ModArmorMaterials.CELESTIUM, ArmorType.BOOTS)));
+
+
+    public static final Item MYTHRIL_HAMMER = registerItem("mythril_hammer", properties -> new com.blocklegend001.immersiveores.item.custom.base.Hammer(ModToolMaterials.MYTHRIL, 5.0f, -3.0f, properties));
+    public static final Item MYTHRIL_EXCAVATOR = registerItem("mythril_excavator", properties -> new com.blocklegend001.immersiveores.item.custom.base.Excavator(ModToolMaterials.MYTHRIL, 1.5f, -3.0f, properties));
+    public static final Item MYTHRIL_PAXEL = registerItem("mythril_paxel", properties -> new com.blocklegend001.immersiveores.item.custom.base.Paxel(ModToolMaterials.MYTHRIL, ModTags.Blocks.MYTHRIL_PAXEL_MINEABLE, 5.0f, -3.0f, properties));
+
+    public static final Item COBALT_HAMMER = registerItem("cobalt_hammer", properties -> new com.blocklegend001.immersiveores.item.custom.base.Hammer(ModToolMaterials.COBALT, 5.0f, -3.0f, properties));
+    public static final Item COBALT_EXCAVATOR = registerItem("cobalt_excavator", properties -> new com.blocklegend001.immersiveores.item.custom.base.Excavator(ModToolMaterials.COBALT, 1.5f, -3.0f, properties));
+    public static final Item COBALT_PAXEL = registerItem("cobalt_paxel", properties -> new com.blocklegend001.immersiveores.item.custom.base.Paxel(ModToolMaterials.COBALT, ModTags.Blocks.COBALT_PAXEL_MINEABLE, 5.0f, -3.0f, properties));
+
+    public static final Item AETHERIUM_HAMMER = registerItem("aetherium_hammer", properties -> new com.blocklegend001.immersiveores.item.custom.base.Hammer(ModToolMaterials.AETHERIUM, 5.0f, -3.0f, properties));
+    public static final Item AETHERIUM_EXCAVATOR = registerItem("aetherium_excavator", properties -> new com.blocklegend001.immersiveores.item.custom.base.Excavator(ModToolMaterials.AETHERIUM, 1.5f, -3.0f, properties));
+    public static final Item AETHERIUM_PAXEL = registerItem("aetherium_paxel", properties -> new com.blocklegend001.immersiveores.item.custom.base.Paxel(ModToolMaterials.AETHERIUM, ModTags.Blocks.AETHERIUM_PAXEL_MINEABLE, 5.0f, -3.0f, properties));
+
+    public static final Item BLOODSTONE_HAMMER = registerItem("bloodstone_hammer", properties -> new com.blocklegend001.immersiveores.item.custom.base.Hammer(ModToolMaterials.BLOODSTONE, 5.0f, -3.0f, properties.fireResistant()));
+    public static final Item BLOODSTONE_EXCAVATOR = registerItem("bloodstone_excavator", properties -> new com.blocklegend001.immersiveores.item.custom.base.Excavator(ModToolMaterials.BLOODSTONE, 1.5f, -3.0f, properties.fireResistant()));
+    public static final Item BLOODSTONE_PAXEL = registerItem("bloodstone_paxel", properties -> new com.blocklegend001.immersiveores.item.custom.base.Paxel(ModToolMaterials.BLOODSTONE, ModTags.Blocks.BLOODSTONE_PAXEL_MINEABLE, 5.0f, -3.0f, properties.fireResistant()));
+
+    public static final Item CELESTIUM_HAMMER = registerItem("celestium_hammer", properties -> new com.blocklegend001.immersiveores.item.custom.base.Hammer(ModToolMaterials.CELESTIUM, 5.0f, -3.0f, properties));
+    public static final Item CELESTIUM_EXCAVATOR = registerItem("celestium_excavator", properties -> new com.blocklegend001.immersiveores.item.custom.base.Excavator(ModToolMaterials.CELESTIUM, 1.5f, -3.0f, properties));
+    public static final Item CELESTIUM_PAXEL = registerItem("celestium_paxel", properties -> new com.blocklegend001.immersiveores.item.custom.base.Paxel(ModToolMaterials.CELESTIUM, ModTags.Blocks.CELESTIUM_PAXEL_MINEABLE, 5.0f, -3.0f, properties));
 
     private static Item.Properties armorProperties(Item.Properties properties, net.minecraft.world.item.equipment.ArmorMaterial material, ArmorType type) {
         return properties.humanoidArmor(material, ArmorType.BODY)
