@@ -594,7 +594,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy("has_enderium_ingot", has(ModItems.ENDERIUM_INGOT))
                         .save(output);
 
-                oreSmelting(List.of(ModItems.RAW_MYTHRIL, ModBlocks.MYTHRIL_ORE), RecipeCategory.MISC, ModItems.MYTHRIL_INGOT,
+                oreSmelting(List.of(ModItems.RAW_MYTHRIL, ModBlocks.MYTHRIL_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MYTHRIL_INGOT,
                         1.0f, 200, "immersiveores:mythril_ingot_from_smelting");
                 oreBlasting(List.of(ModItems.RAW_MYTHRIL, ModBlocks.MYTHRIL_ORE), RecipeCategory.MISC, ModItems.MYTHRIL_INGOT,
                         1.0f, 100, "immersiveores:mythril_ingot_from_blasting");
@@ -607,7 +607,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy("has_mythril_block", has(ModBlocks.MYTHRIL_BLOCK))
                         .save(output, "immersiveores:mythril_ingot_from_block");
 
-                oreSmelting(List.of(ModItems.RAW_COBALT, ModBlocks.COBALT_ORE), RecipeCategory.MISC, ModItems.COBALT_INGOT,
+                oreSmelting(List.of(ModItems.RAW_COBALT, ModBlocks.COBALT_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.COBALT_INGOT,
                         1.0f, 200, "immersiveores:cobalt_ingot_from_smelting");
                 oreBlasting(List.of(ModItems.RAW_COBALT, ModBlocks.COBALT_ORE), RecipeCategory.MISC, ModItems.COBALT_INGOT,
                         1.0f, 100, "immersiveores:cobalt_ingot_from_blasting");
@@ -620,7 +620,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy("has_cobalt_block", has(ModBlocks.COBALT_BLOCK))
                         .save(output, "immersiveores:cobalt_ingot_from_block");
 
-                oreSmelting(List.of(ModItems.RAW_AETHERIUM, ModBlocks.AETHERIUM_ORE), RecipeCategory.MISC, ModItems.AETHERIUM_INGOT,
+                oreSmelting(List.of(ModItems.RAW_AETHERIUM, ModBlocks.AETHERIUM_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.AETHERIUM_INGOT,
                         1.0f, 200, "immersiveores:aetherium_ingot_from_smelting");
                 oreBlasting(List.of(ModItems.RAW_AETHERIUM, ModBlocks.AETHERIUM_ORE), RecipeCategory.MISC, ModItems.AETHERIUM_INGOT,
                         1.0f, 100, "immersiveores:aetherium_ingot_from_blasting");
@@ -633,7 +633,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy("has_aetherium_block", has(ModBlocks.AETHERIUM_BLOCK))
                         .save(output, "immersiveores:aetherium_ingot_from_block");
 
-                oreSmelting(List.of(ModItems.RAW_BLOODSTONE, ModBlocks.BLOODSTONE_ORE), RecipeCategory.MISC, ModItems.BLOODSTONE_INGOT,
+                oreSmelting(List.of(ModItems.RAW_BLOODSTONE, ModBlocks.BLOODSTONE_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.BLOODSTONE_INGOT,
                         1.0f, 200, "immersiveores:bloodstone_ingot_from_smelting");
                 oreBlasting(List.of(ModItems.RAW_BLOODSTONE, ModBlocks.BLOODSTONE_ORE), RecipeCategory.MISC, ModItems.BLOODSTONE_INGOT,
                         1.0f, 100, "immersiveores:bloodstone_ingot_from_blasting");
@@ -646,7 +646,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy("has_bloodstone_block", has(ModBlocks.BLOODSTONE_BLOCK))
                         .save(output, "immersiveores:bloodstone_ingot_from_block");
 
-                oreSmelting(List.of(ModItems.RAW_CELESTIUM, ModBlocks.CELESTIUM_ORE), RecipeCategory.MISC, ModItems.CELESTIUM_INGOT,
+                oreSmelting(List.of(ModItems.RAW_CELESTIUM, ModBlocks.CELESTIUM_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.CELESTIUM_INGOT,
                         1.0f, 200, "immersiveores:celestium_ingot_from_smelting");
                 oreBlasting(List.of(ModItems.RAW_CELESTIUM, ModBlocks.CELESTIUM_ORE), RecipeCategory.MISC, ModItems.CELESTIUM_INGOT,
                         1.0f, 100, "immersiveores:celestium_ingot_from_blasting");
