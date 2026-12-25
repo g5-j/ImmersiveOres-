@@ -295,10 +295,10 @@ public class ModItems {
     public static final Item BLOODSTONE_AXE = registerItem("bloodstone_axe", properties -> new Item(properties.fireResistant().axe(ModToolMaterials.BLOODSTONE, 5.0f, -3.0f)));
     public static final Item BLOODSTONE_SHOVEL = registerItem("bloodstone_shovel", properties -> new Item(properties.fireResistant().shovel(ModToolMaterials.BLOODSTONE, 1.5f, -3.0f)));
     public static final Item BLOODSTONE_HOE = registerItem("bloodstone_hoe", properties -> new Item(properties.fireResistant().hoe(ModToolMaterials.BLOODSTONE, -2.0f, 0.0f)));
-    public static final Item BLOODSTONE_HELMET = registerItem("bloodstone_helmet", properties -> new Item(armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.HELMET)));
-    public static final Item BLOODSTONE_CHESTPLATE = registerItem("bloodstone_chestplate", properties -> new Item(armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.CHESTPLATE)));
-    public static final Item BLOODSTONE_LEGGINGS = registerItem("bloodstone_leggings", properties -> new Item(armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.LEGGINGS)));
-    public static final Item BLOODSTONE_BOOTS = registerItem("bloodstone_boots", properties -> new Item(armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.BOOTS)));
+    public static final Item BLOODSTONE_HELMET = registerItem("bloodstone_helmet", properties -> new com.blocklegend001.immersiveores.item.custom.BloodstoneArmor(ModArmorMaterials.BLOODSTONE, ArmorType.HELMET, armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.HELMET)));
+    public static final Item BLOODSTONE_CHESTPLATE = registerItem("bloodstone_chestplate", properties -> new com.blocklegend001.immersiveores.item.custom.BloodstoneArmor(ModArmorMaterials.BLOODSTONE, ArmorType.CHESTPLATE, armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.CHESTPLATE)));
+    public static final Item BLOODSTONE_LEGGINGS = registerItem("bloodstone_leggings", properties -> new com.blocklegend001.immersiveores.item.custom.BloodstoneArmor(ModArmorMaterials.BLOODSTONE, ArmorType.LEGGINGS, armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.LEGGINGS)));
+    public static final Item BLOODSTONE_BOOTS = registerItem("bloodstone_boots", properties -> new com.blocklegend001.immersiveores.item.custom.BloodstoneArmor(ModArmorMaterials.BLOODSTONE, ArmorType.BOOTS, armorProperties(properties, ModArmorMaterials.BLOODSTONE, ArmorType.BOOTS)));
 
     public static final Item CELESTIUM_SWORD = registerItem("celestium_sword", properties -> new Item(properties.sword(ModToolMaterials.CELESTIUM, 3.0f, -2.4f)));
     public static final Item CELESTIUM_PICKAXE = registerItem("celestium_pickaxe", properties -> new Item(properties.pickaxe(ModToolMaterials.CELESTIUM, 1.0f, -2.8f)));
