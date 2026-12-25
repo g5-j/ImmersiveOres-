@@ -3,7 +3,7 @@
   "id": "immersiveores",
   "version": "${version}",
   "name": "ImmersiveOres",
-  "description": "Immersive Ores add three new ores to the game, Vibranium, Vulpus and Enderium, with the aim of improving the cave and mining experience, with the addition of new armor and tools with special abilities",
+  "description": "ImmersiveOres adds five new minerals—Mythril, Cobalt, Aetherium, Bloodstone and Celestium—with ores, equipment, tools and world generation alongside the original ores.",
   "authors": [
     "Block_Legend001"
   ],
