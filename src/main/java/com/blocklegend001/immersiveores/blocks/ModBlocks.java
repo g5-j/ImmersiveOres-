@@ -100,6 +100,18 @@ public class ModBlocks {
     public static final Block CELESTIUM_BLOCK = registerBlock(CELESTIUM_BLOCK_KEY,
             properties -> new Block(properties.strength(8.0f, 1200.0f).requiresCorrectToolForDrops()));
 
+    public static final ResourceKey<Block> MYTHRIL_DEEPSLATE_ORE_KEY = blockKey("deepslate_mythril_ore");
+    public static final Block MYTHRIL_DEEPSLATE_ORE = registerBlock(MYTHRIL_DEEPSLATE_ORE_KEY,
+            properties -> new Block(properties.strength(4.5f, 6.0f).requiresCorrectToolForDrops()));
+
+    public static final ResourceKey<Block> COBALT_DEEPSLATE_ORE_KEY = blockKey("deepslate_cobalt_ore");
+    public static final Block COBALT_DEEPSLATE_ORE = registerBlock(COBALT_DEEPSLATE_ORE_KEY,
+            properties -> new Block(properties.strength(4.5f, 6.0f).requiresCorrectToolForDrops()));
+
+    public static final ResourceKey<Block> CELESTIUM_DEEPSLATE_ORE_KEY = blockKey("deepslate_celestium_ore");
+    public static final Block CELESTIUM_DEEPSLATE_ORE = registerBlock(CELESTIUM_DEEPSLATE_ORE_KEY,
+            properties -> new Block(properties.strength(4.5f, 6.0f).requiresCorrectToolForDrops()));
+
     private static ResourceKey<Block> blockKey(String name) {
         return ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, name));
     }
