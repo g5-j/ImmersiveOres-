@@ -92,6 +92,14 @@ public class ModBlocks {
     public static final Block BLOODSTONE_BLOCK = registerBlock(BLOODSTONE_BLOCK_KEY,
             properties -> new Block(properties.strength(6.0f, 1200.0f).requiresCorrectToolForDrops()));
 
+
+    public static final ResourceKey<Block> CELESTIUM_ORE_KEY = blockKey("celestium_ore");
+    public static final Block CELESTIUM_ORE = registerBlock(CELESTIUM_ORE_KEY,
+            properties -> new Block(properties.strength(7.0f, 15.0f).requiresCorrectToolForDrops()));
+    public static final ResourceKey<Block> CELESTIUM_BLOCK_KEY = blockKey("celestium_block");
+    public static final Block CELESTIUM_BLOCK = registerBlock(CELESTIUM_BLOCK_KEY,
+            properties -> new Block(properties.strength(8.0f, 1200.0f).requiresCorrectToolForDrops()));
+
     private static ResourceKey<Block> blockKey(String name) {
         return ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, name));
     }
