@@ -286,10 +286,10 @@ public class ModItems {
     public static final Item AETHERIUM_AXE = registerItem("aetherium_axe", properties -> new Item(properties.axe(ModToolMaterials.AETHERIUM, 5.0f, -3.0f)));
     public static final Item AETHERIUM_SHOVEL = registerItem("aetherium_shovel", properties -> new Item(properties.shovel(ModToolMaterials.AETHERIUM, 1.5f, -3.0f)));
     public static final Item AETHERIUM_HOE = registerItem("aetherium_hoe", properties -> new Item(properties.hoe(ModToolMaterials.AETHERIUM, -2.0f, 0.0f)));
-    public static final Item AETHERIUM_HELMET = registerItem("aetherium_helmet", properties -> new Item(armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.HELMET)));
-    public static final Item AETHERIUM_CHESTPLATE = registerItem("aetherium_chestplate", properties -> new Item(armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.CHESTPLATE)));
-    public static final Item AETHERIUM_LEGGINGS = registerItem("aetherium_leggings", properties -> new Item(armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.LEGGINGS)));
-    public static final Item AETHERIUM_BOOTS = registerItem("aetherium_boots", properties -> new Item(armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.BOOTS)));
+    public static final Item AETHERIUM_HELMET = registerItem("aetherium_helmet", properties -> new com.blocklegend001.immersiveores.item.custom.AetheriumArmor(ModArmorMaterials.AETHERIUM, ArmorType.HELMET, armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.HELMET)));
+    public static final Item AETHERIUM_CHESTPLATE = registerItem("aetherium_chestplate", properties -> new com.blocklegend001.immersiveores.item.custom.AetheriumArmor(ModArmorMaterials.AETHERIUM, ArmorType.CHESTPLATE, armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.CHESTPLATE)));
+    public static final Item AETHERIUM_LEGGINGS = registerItem("aetherium_leggings", properties -> new com.blocklegend001.immersiveores.item.custom.AetheriumArmor(ModArmorMaterials.AETHERIUM, ArmorType.LEGGINGS, armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.LEGGINGS)));
+    public static final Item AETHERIUM_BOOTS = registerItem("aetherium_boots", properties -> new com.blocklegend001.immersiveores.item.custom.AetheriumArmor(ModArmorMaterials.AETHERIUM, ArmorType.BOOTS, armorProperties(properties, ModArmorMaterials.AETHERIUM, ArmorType.BOOTS)));
 
     public static final Item BLOODSTONE_SWORD = registerItem("bloodstone_sword", properties -> new Item(properties.fireResistant().sword(ModToolMaterials.BLOODSTONE, 3.0f, -2.4f)));
     public static final Item BLOODSTONE_PICKAXE = registerItem("bloodstone_pickaxe", properties -> new Item(properties.fireResistant().pickaxe(ModToolMaterials.BLOODSTONE, 1.0f, -2.8f)));
