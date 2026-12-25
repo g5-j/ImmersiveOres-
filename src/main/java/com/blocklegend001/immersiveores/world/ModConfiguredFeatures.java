@@ -65,10 +65,10 @@ public class ModConfiguredFeatures {
         RuleTest stoneReplacables = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
         List<OreConfiguration.TargetBlockState> mythrilOres = List.of(
                 OreConfiguration.target(stoneReplacables, ModBlocks.MYTHRIL_ORE.defaultBlockState()),
-                OreConfiguration.target(deepslateReplacables, ModBlocks.MYTHRIL_ORE.defaultBlockState()));
+                OreConfiguration.target(deepslateReplacables, ModBlocks.MYTHRIL_DEEPSLATE_ORE.defaultBlockState()));
         List<OreConfiguration.TargetBlockState> cobaltOres = List.of(
                 OreConfiguration.target(stoneReplacables, ModBlocks.COBALT_ORE.defaultBlockState()),
-                OreConfiguration.target(deepslateReplacables, ModBlocks.COBALT_ORE.defaultBlockState()));
+                OreConfiguration.target(deepslateReplacables, ModBlocks.COBALT_DEEPSLATE_ORE.defaultBlockState()));
         List<OreConfiguration.TargetBlockState> aetheriumOres = List.of(
                 OreConfiguration.target(endReplacables, ModBlocks.AETHERIUM_ORE.defaultBlockState()));
         List<OreConfiguration.TargetBlockState> bloodstoneOres = List.of(
@@ -77,7 +77,7 @@ public class ModConfiguredFeatures {
 
         List<OreConfiguration.TargetBlockState> celestiumOres = List.of(
                 OreConfiguration.target(stoneReplacables, ModBlocks.CELESTIUM_ORE.defaultBlockState()),
-                OreConfiguration.target(deepslateReplacables, ModBlocks.CELESTIUM_ORE.defaultBlockState()));
+                OreConfiguration.target(deepslateReplacables, ModBlocks.CELESTIUM_DEEPSLATE_ORE.defaultBlockState()));
         register(context, OVERWORLD_CELESTIUM_ORE_KEY, Feature.ORE, new OreConfiguration(celestiumOres, 2));
 
         register(context, OVERWORLD_MYTHRIL_ORE_KEY, Feature.ORE, new OreConfiguration(mythrilOres, 5));
