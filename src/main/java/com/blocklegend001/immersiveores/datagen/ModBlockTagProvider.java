@@ -85,6 +85,37 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .setReplace(true);
 
 
+
+        builder(ModTags.Blocks.MYTHRIL_PAXEL_MINEABLE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_AXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .forceAddTag(BlockTags.NEEDS_IRON_TOOL);
+
+        builder(ModTags.Blocks.COBALT_PAXEL_MINEABLE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_AXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .forceAddTag(BlockTags.NEEDS_IRON_TOOL);
+
+        builder(ModTags.Blocks.AETHERIUM_PAXEL_MINEABLE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_AXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .forceAddTag(BlockTags.NEEDS_DIAMOND_TOOL);
+
+        builder(ModTags.Blocks.BLOODSTONE_PAXEL_MINEABLE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_AXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .forceAddTag(BlockTags.NEEDS_DIAMOND_TOOL);
+
+        builder(ModTags.Blocks.CELESTIUM_PAXEL_MINEABLE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_AXE)
+                .forceAddTag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .forceAddTag(BlockTags.NEEDS_DIAMOND_TOOL);
+
         builder(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.MYTHRIL_ORE_KEY, ModBlocks.COBALT_ORE_KEY, ModBlocks.MYTHRIL_BLOCK_KEY, ModBlocks.COBALT_BLOCK_KEY);
         builder(BlockTags.NEEDS_DIAMOND_TOOL)
