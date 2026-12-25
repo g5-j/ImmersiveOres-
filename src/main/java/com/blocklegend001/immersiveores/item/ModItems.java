@@ -35,6 +35,10 @@ public class ModItems {
     public static final Item RAW_BLOODSTONE = registerItem("raw_bloodstone", Item::new);
     public static final Item BLOODSTONE_INGOT = registerItem("bloodstone_ingot", Item::new);
 
+
+    public static final Item RAW_CELESTIUM = registerItem("raw_celestium", Item::new);
+    public static final Item CELESTIUM_INGOT = registerItem("celestium_ingot", Item::new);
+
     //RAW
     public static final Item RAW_VIBRANIUM = registerItem("raw_vibranium",
             properties ->  new ColoredItem(properties.fireResistant(), ChatFormatting.LIGHT_PURPLE));
