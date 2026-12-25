@@ -596,65 +596,65 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
                 oreSmelting(List.of(ModItems.RAW_MYTHRIL, ModBlocks.MYTHRIL_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MYTHRIL_INGOT,
                         1.0f, 200, "immersiveores:mythril_ingot_from_smelting");
-                oreBlasting(List.of(ModItems.RAW_MYTHRIL, ModBlocks.MYTHRIL_ORE), RecipeCategory.MISC, ModItems.MYTHRIL_INGOT,
+                oreBlasting(List.of(ModItems.RAW_MYTHRIL, ModBlocks.MYTHRIL_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MYTHRIL_INGOT,
                         1.0f, 100, "immersiveores:mythril_ingot_from_blasting");
                 shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MYTHRIL_BLOCK)
                         .define('I', ModItems.MYTHRIL_INGOT)
                         .pattern("III").pattern("III").pattern("III")
                         .unlockedBy("has_mythril_ingot", has(ModItems.MYTHRIL_INGOT)).save(output);
-                shapeless(RecipeCategory.MISC, ModItems.MYTHRIL_INGOT, 9)
+                shapeless(RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MYTHRIL_INGOT, 9)
                         .requires(ModBlocks.MYTHRIL_BLOCK)
                         .unlockedBy("has_mythril_block", has(ModBlocks.MYTHRIL_BLOCK))
                         .save(output, "immersiveores:mythril_ingot_from_block");
 
                 oreSmelting(List.of(ModItems.RAW_COBALT, ModBlocks.COBALT_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.COBALT_INGOT,
                         1.0f, 200, "immersiveores:cobalt_ingot_from_smelting");
-                oreBlasting(List.of(ModItems.RAW_COBALT, ModBlocks.COBALT_ORE), RecipeCategory.MISC, ModItems.COBALT_INGOT,
+                oreBlasting(List.of(ModItems.RAW_COBALT, ModBlocks.COBALT_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.COBALT_INGOT,
                         1.0f, 100, "immersiveores:cobalt_ingot_from_blasting");
                 shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBALT_BLOCK)
                         .define('I', ModItems.COBALT_INGOT)
                         .pattern("III").pattern("III").pattern("III")
                         .unlockedBy("has_cobalt_ingot", has(ModItems.COBALT_INGOT)).save(output);
-                shapeless(RecipeCategory.MISC, ModItems.COBALT_INGOT, 9)
+                shapeless(RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.COBALT_INGOT, 9)
                         .requires(ModBlocks.COBALT_BLOCK)
                         .unlockedBy("has_cobalt_block", has(ModBlocks.COBALT_BLOCK))
                         .save(output, "immersiveores:cobalt_ingot_from_block");
 
                 oreSmelting(List.of(ModItems.RAW_AETHERIUM, ModBlocks.AETHERIUM_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.AETHERIUM_INGOT,
                         1.0f, 200, "immersiveores:aetherium_ingot_from_smelting");
-                oreBlasting(List.of(ModItems.RAW_AETHERIUM, ModBlocks.AETHERIUM_ORE), RecipeCategory.MISC, ModItems.AETHERIUM_INGOT,
+                oreBlasting(List.of(ModItems.RAW_AETHERIUM, ModBlocks.AETHERIUM_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.AETHERIUM_INGOT,
                         1.0f, 100, "immersiveores:aetherium_ingot_from_blasting");
                 shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.AETHERIUM_BLOCK)
                         .define('I', ModItems.AETHERIUM_INGOT)
                         .pattern("III").pattern("III").pattern("III")
                         .unlockedBy("has_aetherium_ingot", has(ModItems.AETHERIUM_INGOT)).save(output);
-                shapeless(RecipeCategory.MISC, ModItems.AETHERIUM_INGOT, 9)
+                shapeless(RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.AETHERIUM_INGOT, 9)
                         .requires(ModBlocks.AETHERIUM_BLOCK)
                         .unlockedBy("has_aetherium_block", has(ModBlocks.AETHERIUM_BLOCK))
                         .save(output, "immersiveores:aetherium_ingot_from_block");
 
                 oreSmelting(List.of(ModItems.RAW_BLOODSTONE, ModBlocks.BLOODSTONE_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.BLOODSTONE_INGOT,
                         1.0f, 200, "immersiveores:bloodstone_ingot_from_smelting");
-                oreBlasting(List.of(ModItems.RAW_BLOODSTONE, ModBlocks.BLOODSTONE_ORE), RecipeCategory.MISC, ModItems.BLOODSTONE_INGOT,
+                oreBlasting(List.of(ModItems.RAW_BLOODSTONE, ModBlocks.BLOODSTONE_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.BLOODSTONE_INGOT,
                         1.0f, 100, "immersiveores:bloodstone_ingot_from_blasting");
                 shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLOODSTONE_BLOCK)
                         .define('I', ModItems.BLOODSTONE_INGOT)
                         .pattern("III").pattern("III").pattern("III")
                         .unlockedBy("has_bloodstone_ingot", has(ModItems.BLOODSTONE_INGOT)).save(output);
-                shapeless(RecipeCategory.MISC, ModItems.BLOODSTONE_INGOT, 9)
+                shapeless(RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.BLOODSTONE_INGOT, 9)
                         .requires(ModBlocks.BLOODSTONE_BLOCK)
                         .unlockedBy("has_bloodstone_block", has(ModBlocks.BLOODSTONE_BLOCK))
                         .save(output, "immersiveores:bloodstone_ingot_from_block");
 
                 oreSmelting(List.of(ModItems.RAW_CELESTIUM, ModBlocks.CELESTIUM_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.CELESTIUM_INGOT,
                         1.0f, 200, "immersiveores:celestium_ingot_from_smelting");
-                oreBlasting(List.of(ModItems.RAW_CELESTIUM, ModBlocks.CELESTIUM_ORE), RecipeCategory.MISC, ModItems.CELESTIUM_INGOT,
+                oreBlasting(List.of(ModItems.RAW_CELESTIUM, ModBlocks.CELESTIUM_ORE), RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.CELESTIUM_INGOT,
                         1.0f, 100, "immersiveores:celestium_ingot_from_blasting");
                 shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CELESTIUM_BLOCK)
                         .define('I', ModItems.CELESTIUM_INGOT)
                         .pattern("III").pattern("III").pattern("III")
                         .unlockedBy("has_celestium_ingot", has(ModItems.CELESTIUM_INGOT)).save(output);
-                shapeless(RecipeCategory.MISC, ModItems.CELESTIUM_INGOT, 9)
+                shapeless(RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.CELESTIUM_INGOT, 9)
                         .requires(ModBlocks.CELESTIUM_BLOCK)
                         .unlockedBy("has_celestium_block", has(ModBlocks.CELESTIUM_BLOCK))
                         .save(output, "immersiveores:celestium_ingot_from_block");
