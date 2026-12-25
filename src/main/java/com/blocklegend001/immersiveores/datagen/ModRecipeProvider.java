@@ -708,6 +708,26 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 shaped(RecipeCategory.COMBAT, ModItems.CELESTIUM_CHESTPLATE).define('I', ModItems.CELESTIUM_INGOT).pattern("I I").pattern("III").pattern("III").unlockedBy("has_celestium_ingot", has(ModItems.CELESTIUM_INGOT)).save(output, "immersiveores:celestium_chestplate");
                 shaped(RecipeCategory.COMBAT, ModItems.CELESTIUM_LEGGINGS).define('I', ModItems.CELESTIUM_INGOT).pattern("III").pattern("I I").pattern("I I").unlockedBy("has_celestium_ingot", has(ModItems.CELESTIUM_INGOT)).save(output, "immersiveores:celestium_leggings");
                 shaped(RecipeCategory.COMBAT, ModItems.CELESTIUM_BOOTS).define('I', ModItems.CELESTIUM_INGOT).pattern("I I").pattern("I I").unlockedBy("has_celestium_ingot", has(ModItems.CELESTIUM_INGOT)).save(output, "immersiveores:celestium_boots");
+
+                shaped(RecipeCategory.TOOLS, ModItems.MYTHRIL_HAMMER).define('I', ModItems.MYTHRIL_INGOT).define('S', Items.STICK).pattern("III").pattern("ISI").pattern(" S ").unlockedBy("has_mythril_ingot", has(ModItems.MYTHRIL_INGOT)).save(output, "immersiveores:mythril_hammer");
+                shaped(RecipeCategory.TOOLS, ModItems.MYTHRIL_EXCAVATOR).define('I', ModItems.MYTHRIL_INGOT).define('S', Items.STICK).pattern("III").pattern(" S ").pattern(" S ").unlockedBy("has_mythril_ingot", has(ModItems.MYTHRIL_INGOT)).save(output, "immersiveores:mythril_excavator");
+                shaped(RecipeCategory.TOOLS, ModItems.MYTHRIL_PAXEL).define('I', ModItems.MYTHRIL_INGOT).define('S', Items.STICK).pattern("III").pattern("SIS").pattern(" S ").unlockedBy("has_mythril_ingot", has(ModItems.MYTHRIL_INGOT)).save(output, "immersiveores:mythril_paxel");
+
+                shaped(RecipeCategory.TOOLS, ModItems.COBALT_HAMMER).define('I', ModItems.COBALT_INGOT).define('S', Items.STICK).pattern("III").pattern("ISI").pattern(" S ").unlockedBy("has_cobalt_ingot", has(ModItems.COBALT_INGOT)).save(output, "immersiveores:cobalt_hammer");
+                shaped(RecipeCategory.TOOLS, ModItems.COBALT_EXCAVATOR).define('I', ModItems.COBALT_INGOT).define('S', Items.STICK).pattern("III").pattern(" S ").pattern(" S ").unlockedBy("has_cobalt_ingot", has(ModItems.COBALT_INGOT)).save(output, "immersiveores:cobalt_excavator");
+                shaped(RecipeCategory.TOOLS, ModItems.COBALT_PAXEL).define('I', ModItems.COBALT_INGOT).define('S', Items.STICK).pattern("III").pattern("SIS").pattern(" S ").unlockedBy("has_cobalt_ingot", has(ModItems.COBALT_INGOT)).save(output, "immersiveores:cobalt_paxel");
+
+                shaped(RecipeCategory.TOOLS, ModItems.AETHERIUM_HAMMER).define('I', ModItems.AETHERIUM_INGOT).define('S', Items.STICK).pattern("III").pattern("ISI").pattern(" S ").unlockedBy("has_aetherium_ingot", has(ModItems.AETHERIUM_INGOT)).save(output, "immersiveores:aetherium_hammer");
+                shaped(RecipeCategory.TOOLS, ModItems.AETHERIUM_EXCAVATOR).define('I', ModItems.AETHERIUM_INGOT).define('S', Items.STICK).pattern("III").pattern(" S ").pattern(" S ").unlockedBy("has_aetherium_ingot", has(ModItems.AETHERIUM_INGOT)).save(output, "immersiveores:aetherium_excavator");
+                shaped(RecipeCategory.TOOLS, ModItems.AETHERIUM_PAXEL).define('I', ModItems.AETHERIUM_INGOT).define('S', Items.STICK).pattern("III").pattern("SIS").pattern(" S ").unlockedBy("has_aetherium_ingot", has(ModItems.AETHERIUM_INGOT)).save(output, "immersiveores:aetherium_paxel");
+
+                shaped(RecipeCategory.TOOLS, ModItems.BLOODSTONE_HAMMER).define('I', ModItems.BLOODSTONE_INGOT).define('S', Items.STICK).pattern("III").pattern("ISI").pattern(" S ").unlockedBy("has_bloodstone_ingot", has(ModItems.BLOODSTONE_INGOT)).save(output, "immersiveores:bloodstone_hammer");
+                shaped(RecipeCategory.TOOLS, ModItems.BLOODSTONE_EXCAVATOR).define('I', ModItems.BLOODSTONE_INGOT).define('S', Items.STICK).pattern("III").pattern(" S ").pattern(" S ").unlockedBy("has_bloodstone_ingot", has(ModItems.BLOODSTONE_INGOT)).save(output, "immersiveores:bloodstone_excavator");
+                shaped(RecipeCategory.TOOLS, ModItems.BLOODSTONE_PAXEL).define('I', ModItems.BLOODSTONE_INGOT).define('S', Items.STICK).pattern("III").pattern("SIS").pattern(" S ").unlockedBy("has_bloodstone_ingot", has(ModItems.BLOODSTONE_INGOT)).save(output, "immersiveores:bloodstone_paxel");
+
+                shaped(RecipeCategory.TOOLS, ModItems.CELESTIUM_HAMMER).define('I', ModItems.CELESTIUM_INGOT).define('S', Items.STICK).pattern("III").pattern("ISI").pattern(" S ").unlockedBy("has_celestium_ingot", has(ModItems.CELESTIUM_INGOT)).save(output, "immersiveores:celestium_hammer");
+                shaped(RecipeCategory.TOOLS, ModItems.CELESTIUM_EXCAVATOR).define('I', ModItems.CELESTIUM_INGOT).define('S', Items.STICK).pattern("III").pattern(" S ").pattern(" S ").unlockedBy("has_celestium_ingot", has(ModItems.CELESTIUM_INGOT)).save(output, "immersiveores:celestium_excavator");
+                shaped(RecipeCategory.TOOLS, ModItems.CELESTIUM_PAXEL).define('I', ModItems.CELESTIUM_INGOT).define('S', Items.STICK).pattern("III").pattern("SIS").pattern(" S ").unlockedBy("has_celestium_ingot", has(ModItems.CELESTIUM_INGOT)).save(output, "immersiveores:celestium_paxel");
             }
         };
     }
