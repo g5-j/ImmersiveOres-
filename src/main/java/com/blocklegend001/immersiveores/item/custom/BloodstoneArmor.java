@@ -24,8 +24,11 @@ public class BloodstoneArmor extends Item {
             return;
         }
 
-        boolean wearingBloodstone = player.getInventory().armor.stream()
-                .anyMatch(armorStack -> armorStack.getItem() instanceof BloodstoneArmor);
+        boolean wearingBloodstone =
+                player.getItemBySlot(EquipmentSlot.HEAD).getItem() instanceof BloodstoneArmor
+                || player.getItemBySlot(EquipmentSlot.CHEST).getItem() instanceof BloodstoneArmor
+                || player.getItemBySlot(EquipmentSlot.LEGS).getItem() instanceof BloodstoneArmor
+                || player.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof BloodstoneArmor;
         if (wearingBloodstone) {
             player.addEffect(new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 240, 0, false, false));
         }
