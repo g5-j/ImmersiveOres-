@@ -540,5 +540,20 @@ public class ModItemTagProvider extends FabricTagsProvider.ItemTagsProvider {
         builder(ItemTags.TRIMMABLE_ARMOR).addAll(keys(ModItems.CELESTIUM_HELMET, ModItems.CELESTIUM_CHESTPLATE, ModItems.CELESTIUM_LEGGINGS, ModItems.CELESTIUM_BOOTS));
         builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.CELESTIUM_HELMET, ModItems.CELESTIUM_CHESTPLATE, ModItems.CELESTIUM_LEGGINGS, ModItems.CELESTIUM_BOOTS, ModItems.CELESTIUM_SWORD, ModItems.CELESTIUM_PICKAXE, ModItems.CELESTIUM_AXE, ModItems.CELESTIUM_SHOVEL, ModItems.CELESTIUM_HOE));
         builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.CELESTIUM_SWORD, ModItems.CELESTIUM_AXE));
+
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.MYTHRIL_HAMMER, ModItems.MYTHRIL_EXCAVATOR, ModItems.MYTHRIL_PAXEL));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.MYTHRIL_PAXEL));
+
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.COBALT_HAMMER, ModItems.COBALT_EXCAVATOR, ModItems.COBALT_PAXEL));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.COBALT_PAXEL));
+
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.AETHERIUM_HAMMER, ModItems.AETHERIUM_EXCAVATOR, ModItems.AETHERIUM_PAXEL));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.AETHERIUM_PAXEL));
+
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.BLOODSTONE_HAMMER, ModItems.BLOODSTONE_EXCAVATOR, ModItems.BLOODSTONE_PAXEL));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.BLOODSTONE_PAXEL));
+
+        builder(ConventionalItemTags.ENCHANTABLES).addAll(keys(ModItems.CELESTIUM_HAMMER, ModItems.CELESTIUM_EXCAVATOR, ModItems.CELESTIUM_PAXEL));
+        builder(ConventionalItemTags.MELEE_WEAPON_TOOLS).addAll(keys(ModItems.CELESTIUM_PAXEL));
     }
 }
