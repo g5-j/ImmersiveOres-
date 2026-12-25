@@ -92,6 +92,12 @@ public class ModTags {
         public static final TagKey<Item> VULPUS_REPAIRS = createTag("vulpus_repairs");
         public static final TagKey<Item> ENDERIUM_REPAIRS = createTag("enderium_repairs");
 
+        public static final TagKey<Item> MYTHRIL_REPAIRS = createTag("mythril_repairs");
+        public static final TagKey<Item> COBALT_REPAIRS = createTag("cobalt_repairs");
+        public static final TagKey<Item> AETHERIUM_REPAIRS = createTag("aetherium_repairs");
+        public static final TagKey<Item> BLOODSTONE_REPAIRS = createTag("bloodstone_repairs");
+        public static final TagKey<Item> CELESTIUM_REPAIRS = createTag("celestium_repairs");
+
         private static TagKey<Item> createTag(String name) {
             return TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(ImmersiveOres.MOD_ID, name));
         }
